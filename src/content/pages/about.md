@@ -1,9 +1,9 @@
 ---
 title: "关于我"
-description: "关于 Noah，以及这个记录技术学习与项目实践的博客。"
+description: "关于 Zsx，以及这个记录技术学习与项目实践的博客。"
 ---
 
-你好，我是 Noah，欢迎来到我的个人博客。
+你好，我是 Zsx，欢迎来到我的个人博客。
 
 我在这里整理技术学习笔记，记录项目实践，以及遇到问题时的思考和解决过程。也希望通过这些文章，让你了解我的技术兴趣和做事方式。
 
@@ -15,7 +15,7 @@ description: "关于 Noah，以及这个记录技术学习与项目实践的博�
 
 ## 项目与代码
 
-我的代码和项目可以在 [GitHub：NoahSSJ](https://github.com/NoahSSJ) 查看。
+我的代码和项目可以在 [GitHub：Haki9z](https://github.com/Haki9z) 查看。
 
 后续我会在博客中补充代表项目的介绍，说明项目背景、我负责的工作和具体实现。
 
@@ -23,9 +23,8 @@ description: "关于 Noah，以及这个记录技术学习与项目实践的博�
 
 这个博客也是我展示技术积累和项目经历的地方。具体求职方向、个人经历及简历会陆续补充。
 
-欢迎通过我的 [GitHub 主页](https://github.com/NoahSSJ) 了解更多。
+欢迎通过我的 [GitHub 主页](https://github.com/Haki9z) 了解更多。
 
 ## 关于本站
 
-本站使用 [AstroPaper](https://github.com/satnaing/astro-paper) 模板，
-由 Cloudflare Pages 托管。
+本站使用 [AstroPaper](https://github.com/satnaing/astro-paper) 模板，由 Cloudflare Pages 托管。
