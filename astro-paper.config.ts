@@ -29,11 +29,7 @@ export default defineAstroPaperConfig({
     search: "pagefind",
   },
   socials: [
-    {
-      name: "github",
-      url: "https://github.com/Haki9z",
-      linkTitle: "在 GitHub 上查看 Haki9z",
-    },
+    { name: "github", url: "https://github.com/Haki9z" },
     // { name: "x",        url: "https://x.com/username" },
     // { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
     // { name: "mail",     url: "mailto:yourmail@gmail.com" },
@@ -42,9 +38,6 @@ export default defineAstroPaperConfig({
     { name: "x", url: "https://x.com/intent/post?url=" },
     { name: "telegram", url: "https://t.me/share/url?url=" },
     { name: "whatsapp", url: "https://wa.me/?text=" },
-    {
-      name: "mail",
-      url: "mailto:?subject=分享一篇文章&body=",
-    },
+    { name: "mail", url: "mailto:?subject=See%20this%20post&body=" },
   ],
 });

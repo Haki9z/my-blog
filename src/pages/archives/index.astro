@@ -24,7 +24,7 @@ const t = useTranslations(locale);
 
 const posts = await getCollection("posts");
 const filteredPosts = posts.filter(postFilter);
-const monthFormatter = new Intl.DateTimeFormat(locale, { month: "long" });
+const monthFormatter = new Intl.DateTimeFormat("en", { month: "long" });
 ---
 
 <Layout title={`${t.pages.archivesTitle} | ${config.site.title}`}>

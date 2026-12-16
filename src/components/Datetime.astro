@@ -25,8 +25,7 @@ const {
   timezone: postTimezone,
 } = Astro.props;
 
-const locale = Astro.currentLocale ?? config.site.lang;
-const t = useTranslations(locale);
+const t = useTranslations(Astro.currentLocale);
 
 const isModified = modDatetime && modDatetime > pubDatetime;
 
@@ -34,9 +33,7 @@ const datetime = dayjs(isModified ? modDatetime : pubDatetime).tz(
   postTimezone ?? config.site.timezone
 );
 
-const date = locale.toLowerCase().startsWith("zh")
-  ? datetime.format("YYYY年M月D日")
-  : datetime.format("D MMM, YYYY");
+const date = datetime.format("D MMM, YYYY");
 ---
 
 <div
