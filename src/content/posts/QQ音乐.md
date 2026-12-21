@@ -1,8 +1,8 @@
 ---
-title: "JSVMP01:某Q音乐补环境+纯算逆向(中等)"
+title: "JSVMP01逆向:某Q音乐补环境+纯算(中等)"
 author: "Zsx"
 pubDatetime: 2026-10-26T00:00:00+08:00
-description: "JSVMP逆向"
+description: "签名: sign, 版本号: 2026.10.26"
 tags:
   - JS逆向
   - WEB端
