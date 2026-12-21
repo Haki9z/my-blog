@@ -2,7 +2,7 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://my-blog-6fm.pages.dev/",
+    url: "https://haki9z.cc/",
     title: "Zsx 的技术博客",
     description: "记录技术学习、项目实践与问题解决过程。",
     author: "Zsx",

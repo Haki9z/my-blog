@@ -2,7 +2,7 @@
 
 个人技术博客，记录技术学习笔记、项目实践与问题排查复盘。
 
-- 线上地址：https://my-blog-6fm.pages.dev/
+- 线上地址：https://haki9z.cc/
 - 技术栈：[Astro](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/) + [Pagefind](https://pagefind.app/)（基于 [AstroPaper](https://github.com/satnaing/astro-paper) 主题定制）
 - 部署方式：GitHub + Cloudflare Pages 静态托管
 
